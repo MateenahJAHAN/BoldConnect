@@ -1,6 +1,12 @@
 __pycache__/
 *.pyc
 .env
+.venv/
+.pytest_cache/
+.mypy_cache/
+.coverage
+dist/
+build/
 
 # Model artifacts
 data/zenodo/

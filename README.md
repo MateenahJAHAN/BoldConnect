@@ -21,6 +21,12 @@ Instead of writing code, you can ask:
 Configure your MCP client (Claude/Cursor) to call the Docker command above.
 The server runs on stdio, so the client should launch the command directly.
 
+## Local run (Python)
+1. Install dependencies:
+   - `python3 -m pip install -r requirements.txt`
+2. Run the server:
+   - `python3 -m synapse_mcp.server`
+
 ## Tools exposed to AI agents
 1. `predict_single_pair(smiles, fasta)`
    - Returns a prediction score for a ligand-receptor pair.
@@ -54,6 +60,10 @@ Synapse uses a small adapter layer. Point it at your BOLD-GPCRs code:
 If no BOLD adapter is configured, Synapse falls back to a deterministic dummy engine
 so that the MCP tooling works end-to-end.
 
+Adapter references:
+- `docs/adapter_contract.md`
+- `examples/bold_adapter_template.py`
+
 ## Orphan Cracker workflow
 The `screen_library` tool runs the built-in drug sample against a sequence.
 To use a full DrugBank library, create a CSV with:
@@ -86,6 +96,27 @@ Record a 30-second screen capture:
 1. Paste a receptor FASTA into your AI agent.
 2. Ask it to call `screen_library`.
 3. Show the top hit and confidence.
+
+## Testing
+1. Install dev dependencies:
+   - `python3 -m pip install -r requirements-dev.txt`
+2. Run unit tests:
+   - `python3 -m pytest`
+3. Run MCP smoke test:
+   - `python3 scripts/mcp_smoke_test.py`
+
+## Anthropic Haiku demo
+If you have an Anthropic API key:
+1. Export the key:
+   - `export ANTHROPIC_API_KEY=...`
+2. Run the demo:
+   - `python3 scripts/anthropic_haiku_test.py`
+
+The script will call the MCP server via stdio and use Claude Haiku to request
+tool calls, returning a short summary of the top hits.
+
+## Docs
+- `docs/architecture.md`
 
 ## Disclaimer
 This repository ships only the MCP interface and demo library. You must supply
