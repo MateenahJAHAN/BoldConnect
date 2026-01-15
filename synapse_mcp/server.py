@@ -67,7 +67,7 @@ def _parse_position(mutation_pos: Any) -> int:
     raise ValueError("mutation_pos must be an integer index (1-based).")
 
 
-@mcp.tool
+@mcp.tool()
 def predict_single_pair(smiles: str, fasta: str) -> dict[str, Any]:
     """Predict activity for a single ligand-receptor pair."""
     prediction = ENGINE.predict_single_pair(smiles, fasta)
@@ -78,7 +78,7 @@ def predict_single_pair(smiles: str, fasta: str) -> dict[str, Any]:
     }
 
 
-@mcp.tool
+@mcp.tool()
 def screen_library(
     fasta: str,
     smiles_list: Optional[list[Any]] = None,
@@ -101,7 +101,7 @@ def screen_library(
     }
 
 
-@mcp.tool
+@mcp.tool()
 def predict_mutation_impact(
     smiles: str, wild_type_fasta: str, mutation_pos: Any, new_aa: str
 ) -> dict[str, Any]:
