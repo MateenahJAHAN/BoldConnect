@@ -1,0 +1,6 @@
+name,smiles
+Morphine,CN1CC[C@]23[C@@H]4O[C@H]5Oc6ccc(O)cc6[C@H]5[C@H]4[C@@H]2C=C[C@H]3O
+Naloxone,CC12CCC3C(C1)C(=O)CC4C2C(O)C(O)CC34O
+Caffeine,CN1C=NC2=C1C(=O)N(C(=O)N2C)C
+Epinephrine,CNC(C1=CC(=C(C=C1O)O)O)O
+Atropine,CN1C2CCC1CC(C2)OC(=O)C(CO)C3=CC=CC=C3
