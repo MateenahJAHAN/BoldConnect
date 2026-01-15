@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.env
+
+# Model artifacts
+data/zenodo/
+data/bold-gpcrs/
+*.ckpt
+*.pt
+*.h5
+*.pkl
