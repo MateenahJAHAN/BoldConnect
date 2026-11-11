@@ -121,3 +121,14 @@ tool calls, returning a short summary of the top hits.
 ## Disclaimer
 This repository ships only the MCP interface and demo library. You must supply
 the BOLD-GPCRs model and any licensed datasets yourself.
+
+<!-- portfolio-navigation -->
+## Repository guide
+
+- **Code and notebooks** · [bold_adapter_template.py](examples/bold_adapter_template.py), [scripts](scripts), [synapse_mcp](synapse_mcp), [tests](tests)
+- **Data** · [approved_drugs_sample.csv](data/approved_drugs_sample.csv)
+- **Papers and reports** · [bold-gpcrs-a-transformer-powered-app-for-predicting-ligand-bioactivity-and-mutational-effects-across-class-a-gpcrs.pdf](bold-gpcrs-a-transformer-powered-app-for-predicting-ligand-bioactivity-and-mutational-effects-across-class-a-gpcrs.pdf)
+- **Documentation and notes** · [CHANGELOG.md](CHANGELOG.md), [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md), [CONTRIBUTING.md](CONTRIBUTING.md), [SECURITY.md](SECURITY.md), [docs](docs)
+
+<!-- /portfolio-navigation -->
+
